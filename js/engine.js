@@ -105,6 +105,7 @@
   // Glowing footprints showing the way, lighting up one after another from
   // `from` towards `to`. height(x) gives the ground under each print.
   G.trail = function (ctx, from, to, height) {
+    return;                                     // footprints turned off
     var dir = to > from ? 1 : -1, gap = 15, n = Math.floor(Math.abs(to - from) / gap);
     for (var i = 0; i < n; i++) {
       var x = Math.round(from + dir * i * gap), y = Math.round(height(x)) + (i % 2 ? 4 : 0);

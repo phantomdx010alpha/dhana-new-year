@@ -373,9 +373,6 @@
       if (dist < END - 30) G.trail(ctx, PAIR_X + 22, G.W - 6, function () { return GROUND + 5; });
       pet.draw(ctx, Math.round(dist), GROUND);
       G.drawPair(ctx, PAIR_X, GROUND, walking, dist);
-      var swing = walking && Math.floor(dist / 6) % 2 ? 1 : 0;    // held out on a short stick
-      ctx.fillStyle = '#6b4a60'; ctx.fillRect(PAIR_X + 12, GROUND - 12, 11 + swing, 1);
-      G.lamp(ctx, PAIR_X + 23 + swing, GROUND - 12);
       G.frogAhead(ctx, dist, GROUND + 3);
       G.roadFront(ctx, dist);
       weather(ctx);
